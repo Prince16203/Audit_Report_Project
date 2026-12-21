@@ -1,0 +1,11 @@
+module: hs
+max_per_checkpoint: 10
+points:
+  FULL: 10
+  PARTIAL: 5
+  NOT_COMPLIED: 0
+bands:
+  - {min_pct: 90, label: "90-100%",   color: "#2E7D32"}
+  - {min_pct: 75, label: "75-90%",    color: "#9ACD32"}
+  - {min_pct: 60, label: "60-75%",    color: "#F0A500"}
+  - {min_pct: 0,  label: "below 60%", color: "#C62828"}

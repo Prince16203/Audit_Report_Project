@@ -1,0 +1,370 @@
+module: env
+clauses:
+- 'no': 1
+  name: Legal and Other Requirements
+  ref: '5'
+  checkpoints:
+  - text: 1. Has the site identified a list of Environmental Legal requirements applicable to its activity
+      and services?
+  - text: 2. Is there a legal register prepared for the site and is readily available?
+  - text: 3. Does the legal register address the current requirements?
+  - text: 4. Does it cover all requirements of clause 6.1.3 of ISO 14001?
+  - text: 5. Is there a system of evaluating compliance to the requirements?
+- 'no': 2
+  name: Environmental Objectives and Key Performance Indicators (KPIs)
+  ref: '6'
+  checkpoints:
+  - text: 1. Are the environmental objectives aligned with the overall environmental policy?
+  - text: 2. Are the KPIs measurable and regularly reviewed?
+  - text: 3. Is there a management program in place to achieve the environmental objectives?
+  - text: 4. Are the responsibilities for achieving the objectives clearly defined?
+  - text: 5. Are the KPIs reported in the required format and timescale?
+- 'no': 3
+  name: Environmental Management System (EMS)
+  ref: '7'
+  checkpoints:
+  - text: 1. Is the EMS compliant with ISO 14001 standards?
+  - text: 2. Are internal audits conducted regularly to assess the EMS?
+  - text: 3. Are there records of regular reviews and improvements of the EMS?
+  - text: 4. Are all personnel trained and aware of the EMS procedures?
+  - text: 5. Is there evidence of continuous improvement in the EMS?
+- 'no': 4
+  name: Environmental Policy
+  ref: '7.1'
+  checkpoints:
+  - text: 1. Is the environmental policy up-to-date and signed by senior management?
+  - text: 2. Is the policy communicated to all employees and displayed on-site?
+  - text: 3. Does the policy include commitments to legal compliance and continuous improvement?
+  - text: 4. Are there adequate resources allocated to implement the policy?
+  - text: 5. Is the policy reviewed annually and updated as necessary?
+- 'no': 5
+  name: Construction Environmental Standards
+  ref: '7.2'
+  checkpoints:
+  - text: 1. Are construction activities compliant with the specified environmental standards?
+  - text: 2. Are there procedures in place to minimize environmental impacts during construction?
+  - text: 3. Are all construction sites regularly inspected for environmental compliance?
+  - text: 4. Are there records of any non-compliance and corrective actions taken?
+  - text: 5. Are subcontractors aware of and compliant with the environmental standards?
+- 'no': 6
+  name: Environmental Management Plan (EMP)
+  ref: '7.3'
+  checkpoints:
+  - text: 1. Is there a project-specific EMP in place?
+  - text: 2. Does the EMP include details on environmental mitigation measures?
+  - text: 3. Are the EMPs regularly reviewed and updated?
+  - text: 4. Are all relevant personnel briefed on the EMP?
+  - text: 5. Are there records of EMP implementation and effectiveness?
+- 'no': 7
+  name: Environmental Procedures
+  ref: '7.4'
+  checkpoints:
+  - text: 1. Are environmental procedures documented and accessible?
+  - text: 2. Are the procedures regularly reviewed and updated?
+  - text: 3. Are all employees trained on the relevant environmental procedures?
+  - text: 4. Are there records of compliance with the procedures?
+  - text: 5. Are there any identified gaps or areas for improvement in the procedures?
+- 'no': 8
+  name: Guidance, Forms and Work Instructions
+  ref: '7.5'
+  checkpoints:
+  - text: 1. Are all necessary guidance documents, forms, and work instructions available and accessible?
+  - text: 2. Are these documents regularly reviewed and updated?
+  - text: 3. Are employees trained on how to use these documents?
+  - text: 4. Are there records of compliance with the guidance and instructions?
+  - text: 5. Are there any identified gaps or areas for improvement in these documents?
+- 'no': 9
+  name: Management of Subcontractors
+  ref: '8'
+  checkpoints:
+  - text: 1. Are subcontractors assessed for EMS compliance before engagement?
+  - text: 2. Are subcontractors regularly monitored for environmental performance?
+  - text: 3. Are there clear contractual requirements for subcontractors regarding environmental protection?
+  - text: 4. Are subcontractors provided with necessary environmental training?
+  - text: 5. Are there records of subcontractor compliance and any corrective actions taken?
+- 'no': 10
+  name: Environmental Risk Assessment and Controls
+  ref: '9'
+  checkpoints:
+  - text: 1. Are environmental risk assessments conducted for all relevant activities?
+  - text: 2. Are the risk assessments regularly reviewed and updated?
+  - text: 3. Are control measures implemented to mitigate identified risks?
+  - text: 4. Are all personnel aware of the risk assessments and control measures?
+  - text: 5. Are there records of risk assessments and control measures?
+- 'no': 11
+  name: Method Statements
+  ref: '10'
+  checkpoints:
+  - text: 1. Are method statements prepared for all relevant activities?
+  - text: 2. Do the method statements include detailed risk assessments and environmental impact assessments?
+  - text: 3. Are method statements regularly reviewed and updated?
+  - text: 4. Are all relevant personnel briefed on the method statements?
+  - text: 5. Are there records of compliance with the method statements?
+- 'no': 12
+  name: Competency and Training
+  ref: '11'
+  checkpoints:
+  - text: 1. Are all personnel competent for their environmental roles?
+  - text: 2. Is there a training matrix based on a training needs analysis?
+  - text: 3. Are training records maintained and regularly reviewed?
+  - text: 4. Are specialized training programs provided as necessary?
+  - text: 5. Is the effectiveness of training programs regularly evaluated?
+- 'no': 13
+  name: Communication and Consultation
+  ref: '12'
+  checkpoints:
+  - text: 1. Are there effective communication channels for environmental issues?
+  - text: 2. Are regular environmental meetings held and documented?
+  - text: 3. Are stakeholders and third parties consulted on environmental matters?
+  - text: 4. Are there procedures for reporting and addressing environmental incidents?
+  - text: 5. Are there records of communication and consultation activities?
+- 'no': 14
+  name: Environmental Meetings
+  ref: '13'
+  checkpoints:
+  - text: 1. Are regular environmental meetings scheduled and held as planned?
+  - text: 2. Are the minutes of environmental meetings documented and retained?
+  - text: 3. Are representatives from all relevant stakeholders, including subcontractors, attending the
+      meetings?
+  - text: 4. Are the findings from inspections and audits discussed during the meetings?
+  - text: 5. Are corrective and preventive actions from previous meetings reviewed and validated?
+- 'no': 15
+  name: Reporting
+  ref: '14'
+  checkpoints:
+  - text: 1. Are weekly environmental site inspection reports submitted on time?
+  - text: 2. Are monthly environmental reports comprehensive and submitted by the second day of each month?
+  - text: 3. Do the monthly reports include all required information, such as monitoring results, raw
+      material consumption, and waste generation?
+  - text: 4. Are corrective actions taken based on the recommendations from site inspections and specific
+      directions?
+  - text: 5. Are records of environmental incidents, including corrective and preventive actions, maintained
+      and reported?
+- 'no': 16
+  name: Inspections and Audits
+  ref: '15'
+  checkpoints:
+  - text: 1. Are regular environmental inspections and audits conducted?
+  - text: 2. Are there records of inspection and audit findings?
+  - text: 3. Are corrective actions taken for any identified non-compliance?
+  - text: 4. Are the results of inspections and audits communicated to relevant personnel?
+  - text: 5. Are there procedures for continuous improvement based on inspection and audit findings?
+- 'no': 17
+  name: Environmental Enforcement Notices
+  ref: '16'
+  checkpoints:
+  - text: 1. Are there procedures in place for issuing and addressing environmental enforcement notices?
+  - text: 2. Are improvement notices issued for significant contraventions?
+  - text: 3. Are prohibition notices issued for immediate or imminent risks?
+  - text: 4. Are records of enforcement notices and corrective actions maintained?
+  - text: 5. Are there regular reviews of enforcement notice trends and lessons learned?
+- 'no': 18
+  name: Incident Reporting and Investigation
+  ref: '17'
+  checkpoints:
+  - text: 1. Are all environmental incidents reported and investigated?
+  - text: 2. Are there procedures for incident reporting and investigation?
+  - text: 3. Are corrective and preventive actions implemented for incidents?
+  - text: 4. Are incident reports and investigation records maintained?
+  - text: 5. Are there regular reviews of incident trends and lessons learned?
+- 'no': 19
+  name: Environmentally Friendly Construction Practices
+  ref: '18'
+  checkpoints:
+  - text: 1. Are measures in place to contain air, water, noise, and waste pollution?
+  - text: 2. Are environmentally friendly construction practices implemented?
+  - text: 3. Are there records of compliance with environmentally friendly practices?
+  - text: 4. Are there procedures for preventing mosquito breeding and maintaining welfare facilities?
+  - text: 5. Are there regular inspections and maintenance of welfare facilities?
+- 'no': 20
+  name: Containment of Air Pollutant
+  ref: '18.2'
+  checkpoints:
+  - text: 1. Are measures in place to minimize visible particulate matter during material transport?
+  - text: 2. Are construction equipment and vehicles cleaned before exiting the site?
+  - text: 3. Are dust control methods such as water sprinkling used regularly?
+  - text: 4. Are materials with dust potential covered during transport?
+  - text: 5. Are dumping sites managed to minimize dust production?
+- 'no': 21
+  name: Containment of Water Pollution
+  ref: '18.3'
+  checkpoints:
+  - text: 1. Are measures in place to prevent washout of construction materials into drainage systems?
+  - text: 2. Are bentonite slurries and other grouts collected and disposed of properly?
+  - text: 3. Are oil separators and interceptors provided at maintenance locations?
+  - text: 4. Are spill prevention and control procedures implemented?
+  - text: 5. Are surface run-off and wastewater managed to prevent pollution?
+- 'no': 22
+  name: Containment of Noise and Vibration
+  ref: '18.4'
+  checkpoints:
+  - text: 1. Are noise reduction measures implemented for construction equipment?
+  - text: 2. Are noise levels monitored and kept within permissible limits?
+  - text: 3. Are vibration levels monitored and controlled to prevent damage?
+  - text: 4. Are noise barriers provided near sensitive receptors?
+  - text: 5. Are construction activities scheduled to minimize noise impact?
+- 'no': 23
+  name: Containment of Waste
+  ref: '18.5'
+  checkpoints:
+  - text: 1. Are waste management procedures in place for general, construction, chemical, and hazardous
+      waste?
+  - text: 2. Are waste materials segregated and stored properly?
+  - text: 3. Are waste disposal methods compliant with regulations?
+  - text: 4. Are recycling and reuse practices implemented for construction waste?
+  - text: 5. Are records of waste management activities maintained?
+- 'no': 24
+  name: Housekeeping
+  ref: '19'
+  checkpoints:
+  - text: 1. Are work sites kept clean and tidy to prevent slip, trip, and fall hazards?
+  - text: 2. Are materials stored safely to prevent risks to personnel?
+  - text: 3. Are spills cleaned up immediately using absorbent materials?
+  - text: 4. Are waste containers emptied regularly to prevent build-up?
+  - text: 5. Are loose materials secured to prevent them from inclement weather?
+- 'no': 25
+  name: Prevention of Mosquito Breeding
+  ref: '19.1'
+  checkpoints:
+  - text: 1. Are measures in place to prevent water stagnation at work sites?
+  - text: 2. Are empty cans, oil drums, and other receptacles regularly removed from the site?
+  - text: 3. Are still waters treated weekly to prevent mosquito breeding?
+  - text: 4. Are equipment and items stored in a manner that prevents water retention?
+  - text: 5. Are posters displayed to raise awareness about mosquito breeding prevention?
+- 'no': 26
+  name: Welfare Facilities
+  ref: '20'
+  checkpoints:
+  - text: 1. Are suitable and sufficient welfare facilities provided for all personnel?
+  - text: 2. Are toilets adequately ventilated, lit, and maintained in a clean condition?
+  - text: 3. Are there separate WC facilities for male and female staff?
+  - text: 4. Are septic tanks regularly emptied to prevent overflowing?
+  - text: 5. Is there a dedicated cleaning team to ensure hygiene of welfare facilities?
+- 'no': 27
+  name: Toilets
+  ref: '20.1'
+  checkpoints:
+  - text: 1. Are the number of toilets provided adequate for the number of personnel on site?
+  - text: 2. Are toilets partitioned and equipped with doors and fastenings?
+  - text: 3. Are urinals suitably screened?
+  - text: 4. Are washbasins provided in sufficient numbers?
+  - text: 5. Are toilets regularly cleaned and maintained?
+- 'no': 28
+  name: Control of Substances Hazardous to Health (COSHH)
+  ref: '21'
+  checkpoints:
+  - text: 1. Are hazardous substances recorded in an inventory before being brought on site?
+  - text: 2. Are Material Safety Data Sheets (MSDS) provided for all hazardous substances?
+  - text: 3. Are COSHH assessments conducted for all hazardous substances?
+  - text: 4. Are hazardous substances stored in well-ventilated, bunded, and secure areas?
+  - text: 5. Are spill kits available and used for cleaning up leaks or spills?
+- 'no': 29
+  name: Landscape and Aesthetics
+  ref: '22'
+  checkpoints:
+  - text: 1. Are measures taken to mitigate negative impacts on landscape and aesthetics during construction?
+  - text: 2. Are tree surveys conducted and necessary approvals obtained before cutting trees?
+  - text: 3. Are tree saplings replanted as per State Forest Department norms?
+  - text: 4. Is construction lighting managed to prevent undesired illumination of adjacent areas?
+  - text: 5. Are decorative screen hoardings and site markings used to enhance aesthetics?
+- 'no': 30
+  name: Archaeological and Historic Resources
+  ref: '23'
+  checkpoints:
+  - text: 1. Are measures in place to protect archaeological or historic resources during construction?
+  - text: 2. Is a resource protection plan developed in consultation with The Archaeological Survey of
+      India (ASI)?
+  - text: 3. Are ground vibration monitoring and recording conducted near sensitive resources?
+  - text: 4. Are construction activities halted if previously unidentified historic properties are discovered?
+  - text: 5. Are actions taken to address the impact on historic properties as determined by the Ministry
+      of Environment and MPMRCL?
+- 'no': 31
+  name: Environmental Monitoring
+  ref: '24'
+  checkpoints:
+  - text: 1. Is there a comprehensive environmental monitoring program in place?
+  - text: 2. Are monitoring results regularly reviewed and reported?
+  - text: 3. Are corrective actions taken based on monitoring results?
+  - text: 4. Are monitoring equipment and methods compliant with standards?
+  - text: 4. Are monitoring equipment and methods compliant with standards?
+- 'no': 32
+  name: Ambient Air Quality Monitoring
+  ref: '24.2'
+  checkpoints:
+  - text: 1. Are procedures in place to monitor impacts on ambient air quality?
+  - text: 2. Are air monitoring stations located near air-sensitive receptors?
+  - text: 3. Are dust control measures implemented to maintain air quality?
+  - text: 4. Are monitoring results statistically evaluated and compared with emission standards?
+  - text: 5. Are corrective measures taken if recorded particulate matter levels exceed limits?
+- 'no': 33
+  name: Noise and Vibration
+  ref: '24.3'
+  checkpoints:
+  - text: 1. Are noise and vibration levels monitored and kept within permissible limits?
+  - text: 2. Are noise reduction measures implemented for construction equipment?
+  - text: 3. Are noise barriers provided near sensitive receptors?
+  - text: 4. Are construction activities scheduled to minimize noise impact?
+  - text: 5. Are vibration levels monitored and controlled to prevent damage to structures?
+- 'no': 34
+  name: Sustainable Development & Environmental Considerations
+  ref: '25'
+  checkpoints:
+  - text: 1. Are sustainable development principles integrated into project planning?
+  - text: 2. Are energy efficiency and resource conservation measures implemented?
+  - text: 3. Are there initiatives for indoor environmental quality improvement?
+  - text: 4. Are operations and maintenance practices environmentally sustainable?
+  - text: 5. Are there records of sustainable development initiatives and their outcomes?
+- 'no': 35
+  name: Environmental Certification
+  ref: '25.2'
+  checkpoints:
+  - text: 1. Is the project certified under the Leadership in Indian Green Building Council (IGBC)?
+  - text: 2. Are the policy, rules, norms, and requirements of IGBC adhered to?
+  - text: 3. Are there records of certification and compliance with IGBC standards?
+  - text: 4. Are energy efficiency measures implemented to meet IGBC requirements?
+  - text: 5. Are there initiatives to achieve Platinum certification for the project?
+- 'no': 36
+  name: Energy Efficiency
+  ref: '25.3'
+  checkpoints:
+  - text: 1. Are energy consumption patterns analyzed and optimized?
+  - text: 2. Are systems designed to respond to changes in demand?
+  - text: 3. Are energy-saving technologies and strategies employed?
+  - text: 4. Are thermal assets utilized to aid environmental control?
+  - text: 5. Are on-site renewable energy sources used to meet energy demands?
+- 'no': 37
+  name: Material and Resource Conservation
+  ref: '25.4'
+  checkpoints:
+  - text: 1. Are building materials selected to minimize environmental impact?
+  - text: 2. Are materials with recycled content specified and used?
+  - text: 3. Are construction waste materials recycled or reused?
+  - text: 4. Are local and regional materials specified to reduce transportation impact?
+  - text: 5. Are solid waste management programs implemented at the stations?
+- 'no': 38
+  name: Indoor Environmental Quality
+  ref: '25.5'
+  checkpoints:
+  - text: 1. Are design strategies employed to enhance indoor air quality?
+  - text: 2. Are low VOC emitting materials specified and used?
+  - text: 3. Are methods developed to control chemical and pollutant sources?
+  - text: 4. Are strategies implemented to maximize natural daylight?
+  - text: 5. Are noise and vibration levels minimized to enhance indoor environmental quality?
+- 'no': 39
+  name: Operations and Maintenance
+  ref: '25.6'
+  checkpoints:
+  - text: 1. Are materials and finishes selected for durability and ease of maintenance?
+  - text: 2. Are building systems periodically tested and calibrated for efficiency?
+  - text: 3. Is a permanent monitoring system in place for energy efficiency?
+  - text: 4. Are maintenance materials environmentally friendly?
+  - text: 5. Are cleaning and maintenance procedures designed to prevent dust collection?
+- 'no': 40
+  name: Environmental Penalties
+  ref: '26'
+  checkpoints:
+  - text: 1. Are there procedures in place to address environmental violations?
+  - text: 2. Are penalties imposed for non-compliance with environmental requirements?
+  - text: 3. Are records of environmental violations and penalties maintained?
+  - text: 4. Are corrective actions taken to address environmental violations?
+  - text: 5. Are there regular reviews of environmental penalty trends and lessons learned?
