@@ -1,9 +1,18 @@
+from pathlib import Path
+
 import pytest
+import yaml
 
 from app.services.scoring import Status as S, band_for, load_config, score_audit, score_clause
 
 F, P, N, NA = S.FULL, S.PARTIAL, S.NOT_COMPLIED, S.NA
 cfg = load_config("env")
+FIX = Path(__file__).parent / "fixtures"
+
+
+def load_baseline(module):
+    raw = yaml.safe_load((FIX / f"{module}_baseline.yaml").read_text(encoding="utf-8"))
+    return {name: [S(s) for s in sts] for name, sts in raw["clauses"].items()}
 
 
 def test_legal_requirements_90_percent():
@@ -35,13 +44,7 @@ def test_all_na_clause_has_no_percentage():
 
 
 def test_audit_totals_and_counts():
-    a = score_audit(
-        {
-            "Legal": [F, F, P, F, F],
-            "Water": [P, NA, NA, P, P],
-        },
-        cfg,
-    )
+    a = score_audit({"Legal": [F, F, P, F, F], "Water": [P, NA, NA, P, P]}, cfg)
     assert (a.total_score, a.total_max) == (60, 80)
     assert a.pct == pytest.approx(75)
     assert a.counts[S.FULL] == 4 and a.counts[S.NA] == 2
@@ -54,8 +57,17 @@ def test_bands():
     assert band_for(None, cfg) is None
 
 
-def test_noise_clause_differs_from_report():
-    # Report sheet shows 20/30 (67%) and the PDF shows NA for this clause.
-    # By the rules, two applicable checkpoints give 20/20 = 100%.
-    r = score_clause([NA, F, NA, NA, F], cfg)
-    assert (r.score, r.max_score) == (20, 20)
+def test_noise_clause_matches_spreadsheet():
+    r = score_clause([NA, F, N, NA, F], cfg)
+    assert (r.score, r.max_score) == (20, 30)
+    assert round(r.pct) == 67
+
+
+@pytest.mark.parametrize(
+    "module,score,max_,n_clauses",
+    [("env", 1350, 1640, 40), ("hs", 2260, 2640, 61)],
+)
+def test_baseline_matches_report(module, score, max_, n_clauses):
+    a = score_audit(load_baseline(module), load_config(module))
+    assert (a.total_score, a.total_max) == (score, max_)
+    assert len(a.clauses) == n_clauses

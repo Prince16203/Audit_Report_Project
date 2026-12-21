@@ -1,0 +1,368 @@
+module: hs
+clauses:
+  Responsibilities:
+  - PARTIAL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  Legal and Other Requirements:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  Zero Harm:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  Health and Safety Principles:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Health and Safety Objectives and KPIs:
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  - FULL
+  Health and Safety Management System (HSMS):
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Health and Safety Policy:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Construction Health & Safety Standards:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  Health and Safety Plan:
+  - FULL
+  - FULL
+  - FULL
+  - NOT_COMPLIED
+  - FULL
+  Health and Safety Procedures:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Guidance, Forms, and Work Instructions:
+  - FULL
+  - PARTIAL
+  - PARTIAL
+  - FULL
+  - FULL
+  Management of Subcontractors:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Drugs and Alcohol:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  Risk Assessment and Controls:
+  - FULL
+  - PARTIAL
+  - FULL
+  - NOT_COMPLIED
+  - PARTIAL
+  Construction Design Management (CDM):
+  - FULL
+  - NA
+  - NA
+  - NA
+  - FULL
+  Temporary Works:
+  - NA
+  - NA
+  - NA
+  - NA
+  - NA
+  Lone Working:
+  - NOT_COMPLIED
+  - NOT_COMPLIED
+  - NA
+  - FULL
+  - PARTIAL
+  Method Statements and Task Briefings:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Competency and Training:
+  - FULL
+  - PARTIAL
+  - FULL
+  - PARTIAL
+  - FULL
+  Communication and Consultation:
+  - FULL
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  Third Party Consultation:
+  - FULL
+  - FULL
+  - FULL
+  - NA
+  - FULL
+  Safety Stand-Down Meeting:
+  - NA
+  - FULL
+  - NOT_COMPLIED
+  - PARTIAL
+  - FULL
+  Health and Safety Meetings:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Health and Safety Committee:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  H&S Leadership Forum:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Reporting & Statistics:
+  - FULL
+  - FULL
+  - PARTIAL
+  - PARTIAL
+  - FULL
+  Health and Safety Culture, Award and Recognition Schemes and Initiatives:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Monitoring, Inspections, and Audits:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  H&S Leadership Tours:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Statutory Inspection:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Health and Safety Enforcement:
+  - FULL
+  - FULL
+  - NA
+  - NA
+  - FULL
+  Accident, Incident, and Near Miss Reporting and Investigation:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  Operational Controls:
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  - PARTIAL
+  Welding:
+  - FULL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - FULL
+  Electricity:
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  Overhead Power Lines:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Excavations:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  Confined Spaces:
+  - NA
+  - NA
+  - NA
+  - NA
+  - NA
+  Demolition:
+  - NA
+  - NA
+  - NA
+  - NA
+  - NA
+  Working at Height:
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  Lifting Equipment and Lifting Operations:
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  Steelwork:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Machinery and Equipment:
+  - FULL
+  - PARTIAL
+  - FULL
+  - PARTIAL
+  - NA
+  Hand and Power Tools:
+  - PARTIAL
+  - PARTIAL
+  - FULL
+  - PARTIAL
+  - NA
+  Permit to Work:
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  - FULL
+  Control of Substances Hazardous to Health (COSHH):
+  - PARTIAL
+  - PARTIAL
+  - NA
+  - PARTIAL
+  - PARTIAL
+  Storage and Handling of Materials:
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - FULL
+  Housekeeping:
+  - PARTIAL
+  - FULL
+  - NOT_COMPLIED
+  - PARTIAL
+  - PARTIAL
+  Night Work:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Climatic Conditions:
+  - PARTIAL
+  - FULL
+  - NA
+  - FULL
+  - FULL
+  Personal Protective Equipment (PPE) and Work Clothing:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  Safety Signs and Signals:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Working Over or Adjacent to Water:
+  - NA
+  - NA
+  - NA
+  - NA
+  - NA
+  Welfare Facilities:
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  - NA
+  Worker Welfare Accommodation:
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  - FULL
+  Noise and Vibration:
+  - NA
+  - PARTIAL
+  - NA
+  - NA
+  - PARTIAL
+  Manual Handling:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Security:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - NA
+  Work Adjacent to Live Railways:
+  - NA
+  - NA
+  - NA
+  - FULL
+  - NA
+  Work Adjacent to Live Roadways:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Medical Staff:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL

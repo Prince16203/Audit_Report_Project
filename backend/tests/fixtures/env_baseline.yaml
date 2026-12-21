@@ -1,0 +1,242 @@
+module: env
+clauses:
+  Legal and Other Requirements:
+  - FULL
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  Environmental Objectives and Key Performance Indicators (KPIs):
+  - FULL
+  - PARTIAL
+  - PARTIAL
+  - FULL
+  - FULL
+  Environmental Management System (EMS):
+  - FULL
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  Environmental Policy:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Construction Environmental Standards:
+  - PARTIAL
+  - PARTIAL
+  - FULL
+  - PARTIAL
+  - FULL
+  Environmental Management Plan (EMP):
+  - PARTIAL
+  - FULL
+  - FULL
+  - PARTIAL
+  - PARTIAL
+  Environmental Procedures:
+  - FULL
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  Guidance, Forms and Work Instructions:
+  - PARTIAL
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  Management of Subcontractors:
+  - PARTIAL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Environmental Risk Assessment and Controls:
+  - PARTIAL
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  Method Statements:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Competency and Training:
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  - FULL
+  Communication and Consultation:
+  - FULL
+  - FULL
+  - NA
+  - PARTIAL
+  - FULL
+  Environmental Meetings:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - PARTIAL
+  Reporting:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Inspections and Audits:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Environmental Enforcement Notices:
+  - FULL
+  - NA
+  - NA
+  - NA
+  - NA
+  Incident Reporting and Investigation:
+  - FULL
+  - NOT_COMPLIED
+  - NA
+  - NA
+  - NA
+  Environmentally Friendly Construction Practices:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Containment of Air Pollutant:
+  - FULL
+  - PARTIAL
+  - PARTIAL
+  - FULL
+  - PARTIAL
+  Containment of Water Pollution:
+  - PARTIAL
+  - NA
+  - NA
+  - PARTIAL
+  - PARTIAL
+  Containment of Noise and Vibration:
+  - NA
+  - FULL
+  - NOT_COMPLIED
+  - NA
+  - FULL
+  Containment of Waste:
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - NOT_COMPLIED
+  - FULL
+  Housekeeping:
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  Prevention of Mosquito Breeding:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Welfare Facilities:
+  - PARTIAL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Toilets:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Control of Substances Hazardous to Health (COSHH):
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - PARTIAL
+  - FULL
+  Landscape and Aesthetics:
+  - NA
+  - FULL
+  - FULL
+  - FULL
+  - NA
+  Archaeological and Historic Resources:
+  - NA
+  - NA
+  - NA
+  - NA
+  - NA
+  Environmental Monitoring:
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  - FULL
+  Ambient Air Quality Monitoring:
+  - FULL
+  - NA
+  - FULL
+  - FULL
+  - FULL
+  Noise and Vibration:
+  - FULL
+  - NA
+  - NA
+  - FULL
+  - NA
+  Sustainable Development & Environmental Considerations:
+  - PARTIAL
+  - PARTIAL
+  - NA
+  - FULL
+  - FULL
+  Environmental Certification:
+  - NA
+  - NA
+  - NA
+  - NA
+  - NA
+  Energy Efficiency:
+  - NOT_COMPLIED
+  - FULL
+  - PARTIAL
+  - NA
+  - PARTIAL
+  Material and Resource Conservation:
+  - NA
+  - FULL
+  - PARTIAL
+  - FULL
+  - FULL
+  Indoor Environmental Quality:
+  - NA
+  - NA
+  - NOT_COMPLIED
+  - NA
+  - FULL
+  Operations and Maintenance:
+  - NA
+  - NA
+  - NOT_COMPLIED
+  - FULL
+  - PARTIAL
+  Environmental Penalties:
+  - FULL
+  - FULL
+  - PARTIAL
+  - FULL
+  - PARTIAL

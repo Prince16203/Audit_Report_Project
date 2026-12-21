@@ -1,0 +1,590 @@
+module: hs
+clauses:
+- 'no': 1
+  name: Responsibilities
+  ref: '4'
+  checkpoints:
+  - text: 1. Are the roles and responsibilities for health and safety clearly defined and communicated?
+  - text: 2. Are Chief Project Managers and Senior Managers providing positive leadership on health and
+      safety issues?
+  - text: 3. Are Health and Safety Managers and Officers monitoring and reporting on the effectiveness
+      of the health and safety management system?
+  - text: 4. Are supervisors ensuring that employees under their control attend induction training before
+      working on the site?
+  - text: 5. Are all employees aware of their responsibilities to take care of their own health and safety?
+- 'no': 2
+  name: Legal and Other Requirements
+  ref: '5'
+  checkpoints:
+  - text: 1. Has the site identified a list of Health & Safety Legal requirements applicable to its activity
+      and services?
+  - text: 2. Is there a legal register prepared for the site and is readily available?
+  - text: 3. Does the legal register address the current requirements?
+  - text: 4. Does it cover all requirements of clause 6.1.3 of ISO 45001?
+  - text: 5. Is there a system of evaluating compliance to the requirements?
+- 'no': 3
+  name: Zero Harm
+  ref: '6'
+  checkpoints:
+  - text: 1. Are all personnel committed to the philosophy of Zero Harm?
+  - text: 2. Are strategies for achieving Zero Harm actively promoted and implemented?
+  - text: 3. Are there any incidents of fatalities, permanent disabling injuries, or long-term harm to
+      health?
+  - text: 4. Is the Accident Frequency Rate (AFR) maintained at zero?
+  - text: 5. Are high standards of health and safety actively encouraged across all sites?
+- 'no': 4
+  name: Health and Safety Principles
+  ref: '6.1'
+  checkpoints:
+  - text: 1. Are all accidents considered preventable?
+  - text: 2. Is health and safety led from the top down, with everyone responsible for it?
+  - text: 3. Are positive behaviors reinforced and negative behaviors challenged?
+  - text: 4. Do all personnel have the right to stop work if it is unsafe?
+  - text: 5. Are health and safety principles communicated and understood by all employees?
+- 'no': 5
+  name: Health and Safety Objectives and KPIs
+  ref: '6.2'
+  checkpoints:
+  - text: 1. Are health and safety objectives and KPIs documented and measurable?
+  - text: 2. Are objectives consistent with the health and safety policy and commitment to continuous
+      improvement?
+  - text: 3. Is there a management program for achieving the objectives?
+  - text: 4. Are objectives and KPIs regularly reviewed and updated?
+  - text: 5. Are KPI reports submitted in the required format and timescale?
+- 'no': 6
+  name: Health and Safety Management System (HSMS)
+  ref: '7'
+  checkpoints:
+  - text: 1. Is the HSMS compliant with Indian Regulations and ISO 45001?
+  - text: 2. Are regular reviews of the HSMS performance conducted and improvement actions implemented?
+  - text: 3. Are health and safety policies communicated to all personnel and displayed on noticeboards?
+  - text: 4. Are health and safety procedures regularly reviewed and updated?
+  - text: 5. Are internal audits of the HSMS conducted regularly?
+- 'no': 7
+  name: Health and Safety Policy
+  ref: '7.1'
+  checkpoints:
+  - text: 1. Is the Health and Safety Policy signed by the most senior manager?
+  - text: 2. Is the policy reviewed annually and updated as necessary?
+  - text: 3. Is the policy displayed on office and site noticeboards?
+  - text: 4. Are all personnel aware of the health and safety policy?
+  - text: 5. Does the policy include commitments to a positive health and safety culture and continuous
+      improvement?
+- 'no': 8
+  name: Construction Health & Safety Standards
+  ref: '7.2'
+  checkpoints:
+  - text: 1. Are construction health and safety standards adopted and implemented across all projects?
+  - text: 2. Are standards compliant with Indian legislation?
+  - text: 3. Are standards regularly reviewed and updated?
+  - text: 4. Are all personnel aware of the construction health and safety standards?
+  - text: 5. Are standards communicated and enforced on all sites?
+- 'no': 9
+  name: Health and Safety Plan
+  ref: '7.3'
+  checkpoints:
+  - text: 1. Is there a Health and Safety Plan (HSP) specific to each contract?
+  - text: 2. Is the HSP regularly reviewed and updated?
+  - text: 3. Does the HSP include details on leadership, organization, risk management, and operational
+      controls?
+  - text: 4. Are HSPs communicated to all relevant personnel?
+  - text: 5. Are HSPs reviewed and approved by the Engineer?
+- 'no': 10
+  name: Health and Safety Procedures
+  ref: '7.4'
+  checkpoints:
+  - text: 1. Are health and safety procedures developed for all relevant activities?
+  - text: 2. Are procedures regularly reviewed and updated?
+  - text: 3. Are procedures aligned with MPMRCL project procedures?
+  - text: 4. Are proposed changes to procedures reviewed by the Engineer before implementation?
+  - text: 5. Are procedures communicated to all relevant personnel?
+- 'no': 11
+  name: Guidance, Forms, and Work Instructions
+  ref: '7.5'
+  checkpoints:
+  - text: 1. Are guidance, forms, and work instructions developed as needed?
+  - text: 2. Are forms and templates standardized across all projects?
+  - text: 3. Are forms and templates regularly reviewed and updated?
+  - text: 4. Are forms and templates used consistently across all sites?
+  - text: 5. Are forms and templates reviewed and approved by the Engineer?
+- 'no': 12
+  name: Management of Subcontractors
+  ref: '8'
+  checkpoints:
+  - text: 1. Are subcontractors assessed for health and safety standards before being employed?
+  - text: 2. Are subcontractors monitored for compliance with health and safety requirements?
+  - text: 3. Are subcontractors provided with adequate health and safety training?
+  - text: 4. Are subcontractors held accountable for their health and safety performance?
+  - text: 5. Are subcontractor health and safety standards reviewed and approved by the Engineer?
+- 'no': 13
+  name: Drugs and Alcohol
+  ref: '9'
+  checkpoints:
+  - text: 1. Is there a zero-tolerance policy for drugs and alcohol on site?
+  - text: 2. Are procedures in place for monitoring the use of drugs and alcohol?
+  - text: 3. Are pre-employment, post-incident, for-cause, and random drug and alcohol tests conducted?
+  - text: 4. Are personnel aware of the consequences of being under the influence of drugs or alcohol?
+  - text: 5. Are searches conducted in accordance with the site security policy?
+- 'no': 14
+  name: Risk Assessment and Controls
+  ref: '10'
+  checkpoints:
+  - text: 1. Are risk assessments carried out, recorded, and briefed to relevant personnel before the
+      onset of works?
+  - text: 2. Are control measures implemented in line with the hierarchy of control?
+  - text: 3. Are risk assessments reviewed periodically and after any significant changes?
+  - text: 4. Are risk workshops held at regular intervals to identify health and safety risks?
+  - text: 5. Are findings from risk assessments incorporated into method statements?
+- 'no': 15
+  name: Construction Design Management (CDM)
+  ref: '11'
+  checkpoints:
+  - text: 1. Are health and safety integrated into the management of the project from the start?
+  - text: 2. Are hazards identified early and eliminated or reduced at the design stage?
+  - text: 3. Are constructability/buildability reviews conducted with input from construction teams?
+  - text: 4. Are HAZOP studies performed during the design and construction phases?
+  - text: 5. Are efforts targeted where they can do the most good in terms of health and safety?
+- 'no': 16
+  name: Temporary Works
+  ref: '11.1'
+  checkpoints:
+  - text: 1. Are temporary works procedures established in accordance with BS 5975:2008?
+  - text: 2. Are temporary works designs reviewed and approved by the Engineer?
+  - text: 3. Are temporary works coordinators and supervisors appointed and trained?
+  - text: 4. Are temporary works inspected and maintained in a serviceable condition?
+  - text: 5. Are method statements and permits to work required for all temporary works?
+- 'no': 17
+  name: Lone Working
+  ref: '12'
+  checkpoints:
+  - text: 1. Is lone working avoided wherever possible?
+  - text: 2. Are specific risk assessments conducted for lone working tasks?
+  - text: 3. Are adequate controls and supervision in place for lone workers?
+  - text: 4. Are regular communications maintained with lone workers?
+  - text: 5. Are emergency procedures in place for lone workers?
+- 'no': 18
+  name: Method Statements and Task Briefings
+  ref: '13'
+  checkpoints:
+  - text: 1. Are method statements prepared and approved before work commences?
+  - text: 2. Are method statements regularly reviewed and updated?
+  - text: 3. Are task briefings/STARRT conducted before the start of each day or new activity?
+  - text: 4. Are task briefings/STARRT given in the native language of the workers?
+  - text: 5. Are task briefings/STARRT signed and acknowledged by all personnel?
+- 'no': 19
+  name: Competency and Training
+  ref: '14'
+  checkpoints:
+  - text: 1. Are all personnel provided with health and safety induction training before starting work
+      on site?
+  - text: 2. Is there a training matrix based on a training needs analysis of the workforce?
+  - text: 3. Are specialized training sessions conducted for specific health and safety requirements?
+  - text: 4. Are training records maintained and reviewed for effectiveness?
+  - text: 5. Are regular tool box talks given to the workforce?
+- 'no': 20
+  name: Communication and Consultation
+  ref: '15'
+  checkpoints:
+  - text: 1. Are effective communication channels established for health and safety information?
+  - text: 2. Are health and safety meetings and forums held regularly?
+  - text: 3. Are workers involved in the development and review of health and safety policies and procedures?
+  - text: 4. Are findings from inspections and audits communicated to all relevant personnel?
+  - text: 5. Are consultation processes in place to seek and encourage the opinions and views of employees?
+- 'no': 21
+  name: Third Party Consultation
+  ref: '15.3'
+  checkpoints:
+  - text: 1. Are arrangements in place to address interface issues with stakeholders and third parties?
+  - text: 2. Are hazards eliminated or controlled in consultation with third parties?
+  - text: 3. Are disruptions to third parties minimized?
+  - text: 4. Is information provided to local residents/public about the nature and timescales of works?
+  - text: 5. Are contact numbers provided for complaints or concerns from third parties?
+- 'no': 22
+  name: Safety Stand-Down Meeting
+  ref: '15.4'
+  checkpoints:
+  - text: 1. Are safety stand-down meetings held after major incidents or fatalities?
+  - text: 2. Are lessons learned discussed during the meetings?
+  - text: 3. Is feedback from the workforce encouraged during the meetings?
+  - text: 4. Are top management present and addressing the workforce during the meetings?
+  - text: 5. Are actions from the meetings documented and followed up?
+- 'no': 23
+  name: Health and Safety Meetings
+  ref: '16'
+  checkpoints:
+  - text: 1. Are regular health and safety meetings established to review performance?
+  - text: 2. Are senior managers chairing the health and safety meetings?
+  - text: 3. Are subcontractor representatives attending the health and safety meetings?
+  - text: 4. Are minutes of the meetings produced and retained?
+  - text: 5. Are health and safety the first agenda item in all meetings?
+- 'no': 24
+  name: Health and Safety Committee
+  ref: '16.1'
+  checkpoints:
+  - text: 1. Is a Health and Safety Committee established with representation from both management and
+      labour?
+  - text: 2. Does the committee meet monthly to discuss health and safety issues?
+  - text: 3. Are actions from the committee meetings implemented by a senior manager?
+  - text: 4. Are minutes of the committee meetings produced and retained?
+  - text: 5. Are committee meetings chaired by a senior manager with authority to implement actions?
+- 'no': 25
+  name: H&S Leadership Forum
+  ref: '16.2'
+  checkpoints:
+  - text: 1. Is a H&S Leadership Forum established to provide strategic direction and leadership?
+  - text: 2. Does the forum consist of Project Directors from MPMRCL, the Engineer, and Contractors?
+  - text: 3. Does the forum meet monthly to review performance and authorize H&S initiatives?
+  - text: 4. Are actions from the forum meetings documented and followed up?
+  - text: 5. Are minutes of the forum meetings produced and retained?
+- 'no': 26
+  name: Reporting & Statistics
+  ref: '17'
+  checkpoints:
+  - text: 1. Are weekly H&S Flash Reports submitted by the Contractor?
+  - text: 2. Are monthly Health and Safety Reports submitted by the Contractor?
+  - text: 3. Are statistical data entered into a H&S Dashboard monthly?
+  - text: 4. Are health and safety data and statistics reviewed and validated by the Engineer?
+  - text: 5. Are achievements and concerns reported in the weekly and monthly reports?
+- 'no': 27
+  name: Health and Safety Culture, Award and Recognition Schemes and Initiatives
+  ref: '18'
+  checkpoints:
+  - text: 1. Is a positive health and safety culture promoted across the workforce?
+  - text: 2. Are health and safety awards and recognition schemes implemented?
+  - text: 3. Are monthly award ceremonies held to recognize health and safety achievements?
+  - text: 4. Are health and safety initiatives and campaigns conducted to improve knowledge and performance?
+  - text: 5. Are success stories and best practices shared across the workforce?
+- 'no': 28
+  name: Monitoring, Inspections, and Audits
+  ref: '19'
+  checkpoints:
+  - text: 1. Are daily monitoring and observations of the workplace carried out by management, supervisors,
+      and health and safety staff?
+  - text: 2. Is there a schedule of regular inspections across all sites?
+  - text: 3. Are internal health and safety audits conducted monthly and comprehensive self-assessments
+      every three months?
+  - text: 4. Are external health and safety audits conducted quarterly by accredited third-party agencies?
+  - text: 5. Are corrective actions from audits tracked until they are closed?
+- 'no': 29
+  name: H&S Leadership Tours
+  ref: '19.4'
+  checkpoints:
+  - text: 1. Are H&S Leadership Tours conducted monthly by Project Directors?
+  - text: 2. Are tours recorded on a standardized template and reports issued to the Engineer?
+  - text: 3. Are findings from the tours followed up by the visiting Project Directors?
+  - text: 4. Are tours used to engage with the workforce and promote the importance of H&S?
+  - text: 5. Are tours aimed at making workplaces safer and more environmentally sustainable?
+- 'no': 30
+  name: Statutory Inspection
+  ref: '19.5'
+  checkpoints:
+  - text: 1. Are statutory inspections of plant and equipment carried out in accordance with best practices
+      and local standards?
+  - text: 2. Are test and examination certificates held on site and available for inspection?
+  - text: 3. Are inspections of equipment conducted every three months and marked with a color code?
+  - text: 4. Are records of inspections maintained in the main project offices?
+  - text: 5. Is non-compliant equipment removed from service until inspected and marked correctly?
+- 'no': 31
+  name: Health and Safety Enforcement
+  ref: '20'
+  checkpoints:
+  - text: 1. Are enforcement and disciplinary procedures in place for non-compliance with health and safety
+      standards?
+  - text: 2. Are verbal and formal warnings issued for breaches of health and safety requirements?
+  - text: 3. Are improvement and prohibition notices issued for contraventions of health and safety requirements?
+  - text: 4. Are breaches of health and safety responsibilities reasons for removal from the site?
+  - text: 5. Are activities posing a hazard to safety suspended until corrective actions are taken?
+- 'no': 32
+  name: Accident, Incident, and Near Miss Reporting and Investigation
+  ref: '21'
+  checkpoints:
+  - text: 1. Are all accidents, incidents, dangerous occurrences, diseases, and near misses reported and
+      investigated?
+  - text: 2. Are emergency responses implemented immediately after an accident or incident?
+  - text: 3. Are accidents and incidents notified to the Engineer within 60 minutes?
+  - text: 4. Are investigations carried out to identify the root cause of accidents and incidents?
+  - text: 5. Are investigation reports reviewed by the Engineer and corrective actions tracked?
+- 'no': 33
+  name: Operational Controls
+  ref: '22'
+  checkpoints:
+  - text: 1. Are first aid provisions in accordance with Indian Law?
+  - text: 2. Are first aiders identifiable on site and first aid arrangements communicated to personnel?
+  - text: 3. Are medical requirements and health assessments conducted for all employees?
+  - text: 4. Are emergency preparedness and response plans established and implemented?
+  - text: 5. Are fire risk assessments and precautions against fire in place?
+- 'no': 34
+  name: Welding
+  ref: '22.6'
+  checkpoints:
+  - text: 1. Are only certified persons allowed to undertake welding?
+  - text: 2. Are welders provided with suitable personal protective equipment?
+  - text: 3. Are precautions taken to prevent fires during welding operations?
+  - text: 4. Are gas cylinders turned off when not in use and hoses kept clear of sharp edges?
+  - text: 5. Are connections and equipment regularly checked for faults and leaks?
+- 'no': 35
+  name: Electricity
+  ref: '22.7'
+  checkpoints:
+  - text: 1. Are electrical installations designed, installed, modified, maintained, and repaired by competent
+      persons?
+  - text: 2. Are electrical systems, circuits, installations, and equipment inspected, tested, and color-coded
+      every three months?
+  - text: 3. Are users of electrical equipment inspecting them before use?
+  - text: 4. Are portable appliance tests conducted every three months?
+  - text: 5. Are electrical rooms, distribution boards, and panels locked to prevent unauthorized access?
+- 'no': 36
+  name: Overhead Power Lines
+  ref: '22.9'
+  checkpoints:
+  - text: 1. Are safe systems of work implemented when working close to overhead power lines?
+  - text: 2. Are barriers, signs, and bunting erected to warn personnel of overhead power lines?
+  - text: 3. Are designated routes under overhead power lines kept to a minimum?
+  - text: 4. Are goalposts and signs regularly inspected and maintained?
+  - text: 5. Are method statements and permits to work required for all work under overhead power lines?
+- 'no': 37
+  name: Excavations
+  ref: '22.1'
+  checkpoints:
+  - text: 1. Are geotechnical surveys conducted before excavation works?
+  - text: 2. Are excavations protected from collapse by benching, sloping, or shoring?
+  - text: 3. Are permits to dig systems established and implemented before excavation?
+  - text: 4. Are excavations inspected by a competent person at the start of each shift?
+  - text: 5. Are method statements and permits to work required for all excavation works?
+- 'no': 38
+  name: Confined Spaces
+  ref: '22.12'
+  checkpoints:
+  - text: 1. Are risk assessments conducted for all confined space work?
+  - text: 2. Are competent persons appointed to plan and supervise confined space work?
+  - text: 3. Are confined spaces checked for toxic and flammable vapours before entry?
+  - text: 4. Is continuous monitoring implemented where there is a risk of atmospheric changes?
+  - text: 5. Are emergency rescue and resuscitation arrangements in place for confined space work?
+- 'no': 39
+  name: Demolition
+  ref: '22.13'
+  checkpoints:
+  - text: 1. Is demolition work planned and carried out by trained demolition operatives under supervision?
+  - text: 2. Are pre-surveys conducted to assess the condition and hazards of structures to be demolished?
+  - text: 3. Are temporary works or shoring used to prevent collapse during demolition?
+  - text: 4. Are debris and materials cleared regularly to prevent overloading floors?
+  - text: 5. Are method statements and permits to work required for all demolition work?
+- 'no': 40
+  name: Working at Height
+  ref: '22.14'
+  checkpoints:
+  - text: 1. Is work at height properly planned, organized, and supervised by a competent person?
+  - text: 2. Are edge protection, guard rails, and toe boards provided where necessary?
+  - text: 3. Are scaffolds designed, erected, and inspected by competent persons?
+  - text: 4. Are mobile elevating work platforms (MEWPs) used and inspected according to guidelines?
+  - text: 5. Are fall protection systems and safety harnesses used where collective measures are not practicable?
+- 'no': 41
+  name: Lifting Equipment and Lifting Operations
+  ref: '22.15'
+  checkpoints:
+  - text: 1. Is lifting equipment suitable for the load and inspected regularly?
+  - text: 2. Are lifting operations planned and supervised by qualified personnel?
+  - text: 3. Are lifting accessories inspected before use and marked with their safe working load?
+  - text: 4. Are critical lifts reviewed and approved by the Engineer?
+  - text: 5. Are method statements and lift plans required for all lifting operations?
+- 'no': 42
+  name: Steelwork
+  ref: '22.16'
+  checkpoints:
+  - text: 1. Is the erection sequence of steelwork designed by a competent designer?
+  - text: 2. Are temporary supports used during the erection of steelwork to prevent collapse?
+  - text: 3. Are steelworkers provided with safe access to connecting points and other working places?
+  - text: 4. Are areas beneath steelwork erection kept free of personnel to prevent injuries from falling
+      materials?
+  - text: 5. Are method statements and permits to work required for all steelwork erection?
+- 'no': 43
+  name: Machinery and Equipment
+  ref: '22.18'
+  checkpoints:
+  - text: 1. Are machinery and equipment installed and inspected by competent persons?
+  - text: 2. Are suitable guards and interlocks fitted to machinery to prevent contact with moving parts?
+  - text: 3. Are emergency stop buttons or devices easily accessible on all machinery?
+  - text: 4. Are extraction systems or local exhaust ventilation systems fitted to machinery where necessary?
+  - text: 5. Are machinery and equipment isolated and de-energized during maintenance work?
+- 'no': 44
+  name: Hand and Power Tools
+  ref: '22.19'
+  checkpoints:
+  - text: 1. Are hand tools used for their intended purpose and inspected for damage before use?
+  - text: 2. Are power tools inspected before use and every three months by a competent person?
+  - text: 3. Are suitable PPE worn to prevent injuries from flying fragments and ejected material?
+  - text: 4. Are guards fitted to power tools to protect moving or exposed parts?
+  - text: 5. Are power tools regularly maintained and operated on a workbench where appropriate?
+- 'no': 45
+  name: Permit to Work
+  ref: '22.23'
+  checkpoints:
+  - text: 1. Are permit-to-work (PTW) systems established for high-risk activities?
+  - text: 2. Are PTW procedures covering work planning, risk assessment, and permit authorization in place?
+  - text: 3. Are personnel responsible for issuing and supervising PTWs trained and competent?
+  - text: 4. Are PTWs displayed at the site or in a recognized location near the site?
+  - text: 5. Are PTWs closed out or suspended at the end of the specified duration?
+- 'no': 46
+  name: Control of Substances Hazardous to Health (COSHH)
+  ref: '22.24'
+  checkpoints:
+  - text: 1. Are hazardous substances recorded in an inventory and not brought onto site without a material
+      safety data sheet (MSDS)?
+  - text: 2. Are COSHH assessments carried out before using hazardous substances?
+  - text: 3. Are hazardous substances stored in well-ventilated, secure locations away from ignition sources?
+  - text: 4. Are spill kits positioned in areas where hazardous substances are stored and used?
+  - text: 5. Are personnel provided with instruction, information, and training on hazardous substances?
+- 'no': 47
+  name: Storage and Handling of Materials
+  ref: '22.25'
+  checkpoints:
+  - text: 1. Are materials stored in secure, designated locations with a stable, level base?
+  - text: 2. Are materials and equipment securely stacked to prevent falling or dislodging?
+  - text: 3. Are hazardous materials stored in tanks, drums, or containers that are sound, sealed, and
+      clearly labelled?
+  - text: 4. Are storage areas kept clean, tidy, and free from slip, trip, and fall hazards?
+  - text: 5. Are mechanical means used to move materials wherever possible to avoid manual handling injuries?
+- 'no': 48
+  name: Housekeeping
+  ref: '22.26'
+  checkpoints:
+  - text: 1. Are sites kept clean and tidy and free from slip, trip, and fall hazards?
+  - text: 2. Are workplace areas left clean and tidy at the end of each shift?
+  - text: 3. Are spills cleaned up immediately using absorbent material?
+  - text: 4. Are cables, hoses, and other trailing leads protected, buried, or secured above head height?
+  - text: 5. Are waste containers emptied regularly to prevent a build-up of material?
+- 'no': 49
+  name: Night Work
+  ref: '22.27'
+  checkpoints:
+  - text: 1. Are suitable arrangements in place for night work, including authority from the Engineer?
+  - text: 2. Are area and task lighting provided for all work areas and activities?
+  - text: 3. Are illumination levels checked using a lux meter during the shift?
+  - text: 4. Are personnel who transport, position, raise, and lower mobile lighting towers trained and
+      supervised?
+  - text: 5. Are method statements required for all night works?
+- 'no': 50
+  name: Climatic Conditions
+  ref: '22.28'
+  checkpoints:
+  - text: 1. Are arrangements for managing extremes of weather included in the Health and Safety Plan?
+  - text: 2. Is a Summer Working Plan submitted to the Engineer to prevent and manage heat stress injuries?
+  - text: 3. Are controls in place to reduce exposure to high temperatures and humidity?
+  - text: 4. Are working restrictions during high winds, dust storms, and heavy rain covered in the Health
+      and Safety Plan?
+  - text: 5. Are personnel provided with training, instruction, and information on preventing heat stress
+      injuries?
+- 'no': 51
+  name: Personal Protective Equipment (PPE) and Work Clothing
+  ref: '22.29'
+  checkpoints:
+  - text: 1. Is PPE provided as a last resort where risks cannot be adequately controlled by other means?
+  - text: 2. Are employees given adequate information, instruction, and training on the use of PPE?
+  - text: 3. Is PPE compliant with relevant legislation and Indian standards?
+  - text: 4. Is PPE issued and replaced free of charge when no longer serviceable?
+  - text: 5. Is the wearing of PPE strictly enforced by managers and supervisors?
+- 'no': 52
+  name: Safety Signs and Signals
+  ref: 22.30'
+  checkpoints:
+  - text: 1. Are safety signs displayed where risks to health and safety cannot be avoided by other means?
+  - text: 2. Are safety signs pictorial wherever possible and in Hindi, English, and the native language
+      of the workers?
+  - text: 3. Are safety signs regularly cleaned and inspected to ensure they have not faded or been damaged?
+  - text: 4. Are hand signals consistent with the code of signals shown in BS 6736:1986 or BS 7121:2006?
+  - text: 5. Are personnel trained in the use and meaning of safety signs and signals?
+- 'no': 53
+  name: Working Over or Adjacent to Water
+  ref: '22.31'
+  checkpoints:
+  - text: 1. Are fixed barriers installed where there is a risk of falling into water?
+  - text: 2. Are plant, equipment, and vehicles kept a safe distance from the water's edge?
+  - text: 3. Are personnel provided with personal flotation devices where there is a risk of drowning?
+  - text: 4. Are emergency procedures developed for man overboard and rescue of injured persons from vessels?
+  - text: 5. Are method statements required for all works involving working on or adjacent to water?
+- 'no': 54
+  name: Welfare Facilities
+  ref: '22.32'
+  checkpoints:
+  - text: 1. Are suitable and sufficient welfare facilities provided from the start of the project until
+      completion?
+  - text: 2. Are toilets, washing facilities, and rest areas conveniently located for workers?
+  - text: 3. Are welfare facilities maintained in a clean and hygienic condition?
+  - text: 4. Are drinking water containers regularly cleaned and clearly marked?
+  - text: 5. Are designated smoking areas set up outside of buildings and in safe areas?
+- 'no': 55
+  name: Worker Welfare Accommodation
+  ref: '22.33'
+  checkpoints:
+  - text: 1. Is worker welfare accommodation constructed and operated in accordance with Indian Law?
+  - text: 2. Are accommodations maintained to a high standard with provisions for social services and
+      recreational facilities?
+  - text: 3. Are self-certification inspections conducted monthly for non-compliant accommodations?
+  - text: 4. Are improvement plans developed and implemented for accommodations that fail to meet required
+      standards?
+  - text: 5. Are regular updates provided to the Engineer on the status of worker accommodations?
+- 'no': 56
+  name: Noise and Vibration
+  ref: '22.34'
+  checkpoints:
+  - text: 1. Are assessments carried out for exposure to high noise and vibration levels?
+  - text: 2. Are controls introduced to mitigate noise and vibration levels exceeding statutory limits?
+  - text: 3. Are instruments used for measuring noise and vibration levels calibrated and operated by
+      competent persons?
+  - text: 4. Is exposure to noise and vibration reduced through elimination, substitution, and engineering
+      controls?
+  - text: 5. Are personnel provided with information, instruction, and training on noise and vibration
+      risks?
+- 'no': 57
+  name: Manual Handling
+  ref: '22.35'
+  checkpoints:
+  - text: 1. Is manual handling avoided wherever possible by using mechanical means?
+  - text: 2. Are lifting aids provided for carrying and fitting heavy or awkward items?
+  - text: 3. Are manual handling assessments conducted to identify and reduce injury risks?
+  - text: 4. Are personnel trained in good handling techniques and the use of mechanical aids?
+  - text: 5. Are suitable PPE worn to protect against injuries during manual handling?
+- 'no': 58
+  name: Security
+  ref: '22.36'
+  checkpoints:
+  - text: 1. Are adequate security measures in place to prevent unauthorized access and theft on construction
+      sites?
+  - text: 2. Is a site security plan developed and communicated to security staff?
+  - text: 3. Are access control systems and vehicle passes used to control entry to the site?
+  - text: 4. Are security personnel trained, identifiable, and able to liaise with police and emergency
+      services?
+  - text: 5. Are security incidents logged and reported to the Engineer?
+- 'no': 59
+  name: Work Adjacent to Live Railways
+  ref: '22.41'
+  checkpoints:
+  - text: 1. Are rules provided by the Indian Railway followed when working close to live railways?
+  - text: 2. Are personnel prohibited from encroaching onto the railway without specific authority?
+  - text: 3. Is adequate protection provided in accordance with Indian Railway requirements?
+  - text: 4. Are all personnel wearing high visibility clothing at all times?
+  - text: 5. Are induction training requirements of the Indian Railway strictly observed?
+- 'no': 60
+  name: Work Adjacent to Live Roadways
+  ref: '22.43'
+  checkpoints:
+  - text: 1. Is close liaison maintained with the Police and Municipal Authorities when working adjacent
+      to live roadways?
+  - text: 2. Is a traffic management scheme developed and implemented in accordance with local traffic
+      laws?
+  - text: 3. Are temporary barriers, signs, lights, and road markings provided for road users?
+  - text: 4. Are personnel engaged in activities wearing high visibility clothing?
+  - text: 5. Are traffic marshals appointed and deployed to ensure safe road movement?
+- 'no': 61
+  name: Medical Staff
+  ref: '22.43'
+  checkpoints:
+  - text: 1. Are qualified doctors, nurses, and assistant nurses in attendance at the first aid base during
+      working hours?
+  - text: 2. Is a fully equipped ambulance with emergency life support equipment provided at the first
+      aid base?
+  - text: 3. Are medical staff holding valid licenses and facilities inspected and licensed by relevant
+      authorities?
+  - text: 4. Are medical services available to all site staff and workers, including subcontractors?
+  - text: 5. Are medical records kept confidential and only viewed by medical professionals and the individual
+      upon request?
