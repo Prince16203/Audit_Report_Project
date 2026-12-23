@@ -97,3 +97,8 @@ def test_full_baseline_through_the_api(client, world, module, score, max_, pct):
     assert round(s["pct"], 1) == pct
     assert s["unanswered"] == 0
     assert len(s["clauses"]) == len(load_template(module)["clauses"])
+
+def test_me_returns_roles(client, world):
+    r = client.get("/me", headers=world["viewer"])
+    assert r.status_code == 200
+    assert r.json()["roles"] == {"env": "viewer", "hs": "viewer"}   
