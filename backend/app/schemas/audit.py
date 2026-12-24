@@ -23,6 +23,7 @@ class AuditOut(BaseModel):
     period_label: str | None
     audit_date: date | None
     status: str
+    template_version: int
     created_at: datetime
 
 

@@ -13,7 +13,7 @@ from sqlalchemy.orm import Session
 
 from app.core.db import SessionLocal
 from app.models import Audit, EnvResponse, Membership, Organization, User
-from app.services.templates import load_template
+from app.services.templates import latest_template
 
 FIXTURE = Path(__file__).resolve().parent.parent / "tests" / "fixtures" / "env_baseline.yaml"
 DEMO_ORG = "Demo Organization"
@@ -54,12 +54,14 @@ def seed_baseline(db: Session, org: Organization, creator: User) -> None:
         print("baseline audit already exists, skipping")
         return
     baseline = yaml.safe_load(FIXTURE.read_text(encoding="utf-8"))["clauses"]
+    template = latest_template(db, org.id, "env")
     audit = Audit(org_id=org.id, module="env", title=BASELINE_TITLE,
-                  period_label="July to Sep 2026", created_by=creator.id)
+                  period_label="July to Sep 2026", template_version_id=template.id,
+                  created_by=creator.id)
     db.add(audit)
     db.flush()
     rows = []
-    for clause in load_template("env")["clauses"]:
+    for clause in template.content["clauses"]:
         statuses = baseline[clause["name"]]
         assert len(statuses) == len(clause["checkpoints"]), clause["name"]
         for i, status in enumerate(statuses, start=1):

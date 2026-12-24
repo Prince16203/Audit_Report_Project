@@ -1,10 +1,10 @@
 import uuid
 from datetime import date, datetime
 
-from sqlalchemy import (BigInteger, CheckConstraint, Date, DateTime, ForeignKey,
+from sqlalchemy import (BigInteger, CheckConstraint, Date, DateTime, ForeignKey, Integer,
                         String, UniqueConstraint, func)
 from sqlalchemy.dialects.postgresql import JSONB
-from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.models.base import Base
 
@@ -46,6 +46,27 @@ class Membership(Base):
     role: Mapped[str] = mapped_column(String(16))
 
 
+class TemplateVersion(Base):
+    """One version of a module's checklist (clauses and checkpoints) for one organization.
+    An audit stays tied to the version it was created from."""
+    __tablename__ = "template_versions"
+    __table_args__ = (
+        UniqueConstraint("org_id", "module", "version", name="uq_template_org_module_version"),
+        UniqueConstraint("org_id", "module", "checksum", name="uq_template_org_module_checksum"),
+        CheckConstraint("module IN ('env','hs')", name="ck_template_module"),
+        CORE,
+    )
+    id: Mapped[uuid.UUID] = mapped_column(primary_key=True, default=uuid.uuid4)
+    org_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("core.organizations.id"))
+    module: Mapped[str] = mapped_column(String(8))
+    version: Mapped[int] = mapped_column(Integer)
+    checksum: Mapped[str] = mapped_column(String(64))
+    content: Mapped[dict] = mapped_column(JSONB)  # {"clauses": [...]}
+    source_name: Mapped[str | None] = mapped_column(String(300))
+    created_by: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("core.users.id"))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
 class Audit(Base):
     __tablename__ = "audits"
     __table_args__ = (
@@ -60,8 +81,15 @@ class Audit(Base):
     period_label: Mapped[str | None] = mapped_column(String(100))
     audit_date: Mapped[date | None] = mapped_column(Date)
     status: Mapped[str] = mapped_column(String(16), default="draft")
+    template_version_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("core.template_versions.id"))
     created_by: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("core.users.id"))
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+    template: Mapped["TemplateVersion"] = relationship(lazy="joined")
+
+    @property
+    def template_version(self) -> int:
+        return self.template.version
 
 
 class ActivityLog(Base):

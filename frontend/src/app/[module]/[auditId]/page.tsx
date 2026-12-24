@@ -65,7 +65,7 @@ export default function AuditPage() {
         </Link>
         <h1 className="mt-1 text-2xl font-semibold">{audit.title}</h1>
         <p className="text-sm text-slate-500">
-          {audit.period_label ?? "No period"} · status {audit.status} · your role: {role}
+          {audit.period_label ?? "No period"} · status {audit.status} · checklist v{audit.template_version} · your role: {role}
         </p>
         {!canEdit && (
           <p className="mt-2 rounded bg-slate-100 p-2 text-sm text-slate-700">

@@ -11,7 +11,7 @@ from app.models import ActivityLog, Audit, EnvResponse, HsResponse
 from app.schemas.audit import (AuditCreate, AuditOut, BandOut, CheckpointOut, ChecklistOut,
                                ClauseOut, ClauseScoreOut, ResponseIn, ResponseOut, ScoreOut)
 from app.services.scoring import Status, band_for, load_config, score_audit
-from app.services.templates import checkpoint_count, load_template
+from app.services.templates import checkpoint_count, latest_template
 
 router = APIRouter(prefix="/audits", tags=["audits"])
 
@@ -41,8 +41,10 @@ def create_audit(
     user: CurrentUser = Depends(get_current_user),
 ):
     ensure_role(user, body.module, WRITE_ROLES)
+    template = latest_template(db, user.org_id, body.module)
     audit = Audit(
         org_id=user.org_id,
+        template_version_id=template.id,
         module=body.module,
         title=body.title,
         period_label=body.period_label,
@@ -55,7 +57,7 @@ def create_audit(
                        entity="audit", entity_id=str(audit.id), detail={"module": body.module}))
     db.commit()
     db.refresh(audit)
-    return audit
+    return AuditOut.model_validate(audit)
 
 
 @router.get("", response_model=list[AuditOut])
@@ -69,7 +71,7 @@ def list_audits(
     stmt = (select(Audit)
             .where(Audit.org_id == user.org_id, Audit.module.in_(modules))
             .order_by(Audit.created_at.desc()))
-    return db.scalars(stmt).all()
+    return [AuditOut.model_validate(a) for a in db.scalars(stmt).all()]
 
 
 @router.get("/{audit_id}", response_model=ChecklistOut)
@@ -81,7 +83,7 @@ def get_checklist(
     audit = get_audit(db, user, audit_id)
     answers = load_answers(db, audit)
     clauses = []
-    for c in load_template(audit.module)["clauses"]:
+    for c in audit.template.content["clauses"]:
         cps = []
         for i, cp in enumerate(c["checkpoints"], start=1):
             r = answers.get((c["no"], i))
@@ -107,7 +109,7 @@ def save_response(
     if audit.status == "final":
         raise HTTPException(status_code=409, detail="Audit is final and cannot be edited")
 
-    n = checkpoint_count(audit.module, body.clause_no)
+    n = checkpoint_count(audit.template.content, body.clause_no)
     if n is None:
         raise HTTPException(status_code=404, detail=f"Unknown clause {body.clause_no}")
     if body.checkpoint_no > n:
@@ -152,9 +154,10 @@ def get_score(
     cfg = load_config(audit.module)
     answers = load_answers(db, audit)
 
+    template_clauses = audit.template.content["clauses"]
     statuses: dict[str, list[Status]] = {}
     unanswered = 0
-    for c in load_template(audit.module)["clauses"]:
+    for c in template_clauses:
         sts = []
         for i, _ in enumerate(c["checkpoints"], start=1):
             r = answers.get((c["no"], i))
@@ -171,7 +174,7 @@ def get_score(
         return BandOut(label=b["label"], color=b["color"]) if b else None
 
     clause_out = []
-    for c in load_template(audit.module)["clauses"]:
+    for c in template_clauses:
         cs = result.clauses[str(c["no"])]
         clause_out.append(ClauseScoreOut(
             no=c["no"], name=c["name"], ref=c["ref"], score=cs.score,

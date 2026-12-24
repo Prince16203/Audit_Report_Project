@@ -24,6 +24,7 @@ def test_create_audit_and_empty_checklist(client, world):
     audit_id = create_audit(client, world["auditor"])
     r = client.get(f"/audits/{audit_id}", headers=world["auditor"])
     assert r.status_code == 200
+    assert r.json()["audit"]["template_version"] == 1
     clauses = r.json()["clauses"]
     assert len(clauses) == 40
     assert sum(len(c["checkpoints"]) for c in clauses) == 200

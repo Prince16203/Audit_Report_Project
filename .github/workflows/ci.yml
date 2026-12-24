@@ -28,6 +28,7 @@ jobs:
           python-version: "3.14"
       - run: pip install -r requirements.txt
       - run: alembic upgrade head
+      - run: alembic check
       - run: pytest -v
 
     frontend:

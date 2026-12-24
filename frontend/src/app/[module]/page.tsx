@@ -89,6 +89,14 @@ export default function ModulePage() {
           >
             {creating ? "Creating..." : "New audit"}
           </button>
+
+          <Link
+            href={`/${module}/import`}
+            className="ml-auto rounded border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:border-slate-500"
+          >
+            Import from Excel
+          </Link>
+
         </form>
       )}
 
