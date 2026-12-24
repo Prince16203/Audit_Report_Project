@@ -54,5 +54,6 @@ def world(db):
     return {
         "auditor": {"X-Dev-User": make_user(db, org, "auditor").email},
         "viewer": {"X-Dev-User": make_user(db, org, "viewer").email},
+        "admin": {"X-Dev-User": make_user(db, org, "admin").email},
         "outsider": {"X-Dev-User": make_user(db, other, "auditor").email},
     }

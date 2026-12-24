@@ -29,6 +29,7 @@ export interface Audit {
   period_label: string | null;
   audit_date: string | null;
   status: string;
+  template_version: number;
   created_at: string;
 }
 
@@ -80,6 +81,34 @@ export interface Score {
   clauses: ClauseScore[];
 }
 
+export interface TemplateDiff {
+  added_clauses: string[];
+  removed_clauses: string[];
+  renamed_clauses: string[];
+  checkpoint_count_changes: string[];
+  changed_checkpoint_texts: number;
+}
+
+export interface ImportPreview {
+  sheet: string | null;
+  clauses: number;
+  checkpoints: number;
+  answered: number;
+  unanswered: number;
+  counts: Record<Status, number>;
+  total_score: number;
+  total_max: number;
+  pct: number | null;
+  band: Band | null;
+  matches_version: number | null;
+  latest_version: number;
+  requires_new_version: boolean;
+  diff: TemplateDiff | null;
+  errors: string[];
+  warnings: string[];
+  can_import: boolean;
+}
+
 export interface SaveBody {
   clause_no: number;
   checkpoint_no: number;
@@ -91,7 +120,7 @@ export interface SaveBody {
 const BASE = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
 
 // Temporary dev login: the API picks the user from the X-Dev-User header.
-export const DEV_USERS = ["auditor@demo.local", "viewer@demo.local"];
+export const DEV_USERS = ["auditor@demo.local", "viewer@demo.local", "admin@demo.local"];
 
 export function getDevUser(): string | null {
   if (typeof window === "undefined") return null;
@@ -117,8 +146,8 @@ export function errorMessage(e: unknown): string {
 
 async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   const headers: Record<string, string> = {};
-  if (init.body) headers["Content-Type"] = "application/json";
-  const dev = getDevUser();
+  if (init.body && !(init.body instanceof FormData)) headers["Content-Type"] = "application/json";
+  const dev = getDevUser(); 
   if (dev) headers["X-Dev-User"] = dev;
 
   let res: Response;
@@ -147,6 +176,9 @@ export const api = {
     request<Audit>("/audits", { method: "POST", body: JSON.stringify(body) }),
   checklist: (id: string) => request<Checklist>(`/audits/${id}`),
   score: (id: string) => request<Score>(`/audits/${id}/score`),
+  previewImport: (body: FormData) =>
+  request<ImportPreview>("/imports/excel/preview", { method: "POST", body }),
+  importExcel: (body: FormData) => request<Audit>("/imports/excel", { method: "POST", body }),
   saveResponse: (id: string, body: SaveBody) =>
     request<unknown>(`/audits/${id}/responses`, { method: "PUT", body: JSON.stringify(body) }),
 };
