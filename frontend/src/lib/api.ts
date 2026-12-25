@@ -109,6 +109,37 @@ export interface ImportPreview {
   can_import: boolean;
 }
 
+export interface Positive {
+  title: string;
+  detail: string;
+}
+
+export interface Improvement {
+  area: string;
+  detail: string;
+  priority: "high" | "medium" | "low";
+}
+
+export interface SummaryContent {
+  overview: string;
+  positives: Positive[];
+  improvements: Improvement[];
+  conclusion: string;
+}
+
+export interface Summary {
+  status: "draft" | "approved";
+  content: SummaryContent;
+  edited: boolean;
+  model: string;
+  generated_at: string;
+  updated_at: string;
+  approved_at: string | null;
+  approved_by: string | null;
+  stale: boolean;
+  number_warnings: string[];
+}
+
 export interface SaveBody {
   clause_no: number;
   checkpoint_no: number;
@@ -179,6 +210,16 @@ export const api = {
   previewImport: (body: FormData) =>
   request<ImportPreview>("/imports/excel/preview", { method: "POST", body }),
   importExcel: (body: FormData) => request<Audit>("/imports/excel", { method: "POST", body }),
+    getSummary: (id: string) => request<Summary | null>(`/audits/${id}/summary`),
+  generateSummary: (id: string) => request<Summary>(`/audits/${id}/summary/generate`, { method: "POST" }),
+  saveSummary: (id: string, body: SummaryContent) =>
+    request<Summary>(`/audits/${id}/summary`, { method: "PUT", body: JSON.stringify(body) }),
+  approveSummary: (id: string, confirmStale: boolean) =>
+    request<Summary>(`/audits/${id}/summary/approve`, {
+      method: "POST",
+      body: JSON.stringify({ confirm_stale: confirmStale }),
+    }),
+  reopenSummary: (id: string) => request<Summary>(`/audits/${id}/summary/reopen`, { method: "POST" }),
   saveResponse: (id: string, body: SaveBody) =>
     request<unknown>(`/audits/${id}/responses`, { method: "PUT", body: JSON.stringify(body) }),
 };

@@ -9,6 +9,10 @@ class Settings(BaseSettings):
     environment: str = "development"
     auth_mode: str = "dev"  # "dev" = temporary header-based login, replaced by real auth later
     dev_user_email: str = "auditor@demo.local"
+    anthropic_api_key: str | None = None
+    anthropic_model: str = "claude-sonnet-5-6"
+    summary_max_tokens: int = 3000
+    summary_min_interval_seconds: int = 15  # minimum gap between two generations for one audit
 
 
 settings = Settings()

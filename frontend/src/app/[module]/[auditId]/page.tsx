@@ -6,6 +6,7 @@ import { useParams } from "next/navigation";
 import ChecklistGrid from "@/components/ChecklistGrid";
 import ClauseChart from "@/components/ClauseChart";
 import ScoreSummary from "@/components/ScoreSummary";
+import SummaryPanel from "@/components/SummaryPanel";
 import { MODULES, api, errorMessage, isModule, type Checklist, type Me, type Score } from "@/lib/api";
 
 export default function AuditPage() {
@@ -82,6 +83,13 @@ export default function AuditPage() {
         <summary className="cursor-pointer font-medium">Clause-wise compliance</summary>
         <div className="mt-3">
           <ClauseChart clauses={score.clauses} />
+        </div>
+      </details>
+
+      <details className="rounded-lg border border-slate-200 bg-white p-4" open>
+        <summary className="cursor-pointer font-medium">Executive summary</summary>
+        <div className="mt-3">
+          <SummaryPanel auditId={auditId} canEdit={role === "admin" || role === "auditor"} />
         </div>
       </details>
 
